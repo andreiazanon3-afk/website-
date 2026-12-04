@@ -88,12 +88,17 @@ footer{text-align:center;margin-top:40px}
 .primary.soft small{color:var(--muted);opacity:1}
 .primary.soft span{color:var(--nude)}
 .primary.soft.first{margin-top:0}
-.primary.deck{margin-top:10px;padding:56px 14px 14px;gap:0;align-items:stretch;background:url(baralho-fundo.jpg) center/cover;color:#F6F1E9}
+.primary.deck{margin-top:10px;height:210px;display:flex;align-items:flex-end;padding:14px;background:url(baralho-fundo.jpg) center/cover;color:#F6F1E9}
 .primary.deck:hover{filter:saturate(1.1)}
-.primary.deck>div{background:rgba(20,48,63,.9);padding:16px 16px 14px;flex:1}
-.primary.deck>span{background:rgba(20,48,63,.9);padding:0 14px 0 4px;display:flex;align-items:center}
-.primary.deck .eyebrow{display:inline-block;font-size:.68rem;letter-spacing:.2em;font-weight:600;color:var(--petroleo);background:var(--nude-2);padding:4px 8px;margin-bottom:10px}
-.primary.deck b{font-size:1.15rem}
+.primary.deck .panel{display:flex;align-items:center;gap:12px;width:100%;background:rgba(20,48,63,.92);padding:12px 14px}
+.primary.deck small{font-size:.84rem}
+.primary.deck.grp{margin-top:0;position:relative;overflow:hidden;background:radial-gradient(circle at 85% 18%,transparent 0 64px,rgba(201,168,142,.45) 65px 66px,transparent 67px),radial-gradient(circle at 12% 30%,transparent 0 90px,rgba(201,168,142,.3) 91px 92px,transparent 93px),linear-gradient(135deg,var(--vinho) 0%,var(--petroleo) 75%)}
+.primary.deck.grp .wm{position:absolute;left:16px;top:12px;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:2.1rem;line-height:1;color:rgba(246,241,233,.9)}
+.primary.deck.grp .panel{background:rgba(20,48,63,.75)}
+.primary.deck .eyebrow{display:inline-block;font-size:.68rem;letter-spacing:.2em;font-weight:600;color:var(--petroleo);background:var(--nude-2);padding:3px 7px;margin-bottom:6px}
+.primary.deck b{font-size:1.08rem}
+.primary.deck.devo{background-image:url(devocional-capa.jpg);background-position:center 58%}
+.primary.deck.first{margin-top:0}
 .primary{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--vinho);color:#F6F1E9;text-decoration:none;padding:20px 20px;transition:background .2s}
 .primary:hover{background:var(--vinho-2)}
 .primary b{display:block;font-size:1.08rem}
@@ -167,10 +172,10 @@ html,body{overflow-x:clip}
 
 <div class="w">
   <p class="door-lbl">Quero começar agora, de graça</p>
-  <a class="primary group" href="https://chat.whatsapp.com/E9tj58QCLnRBWZFMyuYU44?s=cl&p=i&ilr=2"><div><b>Entrar no grupo gratuito Maternidade Moderna</b><small>Mães trocando experiências, comigo junto</small></div><span>→</span></a>
+  <a class="primary deck grp" href="https://chat.whatsapp.com/E9tj58QCLnRBWZFMyuYU44?s=cl&p=i&ilr=2"><span class="wm">mães que<br>se escutam</span><div class="panel"><div><span class="eyebrow">GRATUITO</span><b>Grupo Maternidade Moderna</b><small>Mães trocando experiências, comigo junto</small></div><span>→</span></div></a>
   <p class="door-lbl two">Pra acompanhar no dia a dia</p>
-  <a class="primary soft first" href="https://www.instagram.com/andreiazanon__"><div><b>Devocional da Mãe Moderna</b><small>Uma página por dia na Assinatura do meu Instagram, R$19,90/mês</small></div><span>→</span></a>
-  <a class="primary deck" href="https://ig.me/m/andreiazanon__"><div><span class="eyebrow">LISTA DE ESPERA</span><b>Baralho da Maternidade Moderna</b><small>40 perguntas para abrir conversas em família. Me chama no direct e tu fica sabendo primeiro</small></div><span>→</span></a>
+  <a class="primary deck devo first" href="https://www.instagram.com/andreiazanon__"><div class="panel"><div><span class="eyebrow">ASSINATURA DO INSTAGRAM</span><b>Devocional da Mãe Moderna</b><small>Uma página por dia pra cuidar de ti · R$19,90/mês</small></div><span>→</span></div></a>
+  <a class="primary deck" href="https://ig.me/m/andreiazanon__"><div class="panel"><div><span class="eyebrow">LISTA DE ESPERA</span><b>Baralho da Maternidade Moderna</b><small>40 perguntas pra abrir conversas em família</small></div><span>→</span></div></a>
 
   <p class="door-lbl two">Quero resolver com a Andreia</p>
   <a class="primary" href="https://forms.gle/SnpxkZbVSCApmRT8A"><div><b>Agendar atendimento sistêmico</b><small>Individual, olhando para a tua história</small></div><span>→</span></a>
